@@ -110,7 +110,6 @@
                     <div class="hidden md:ml-12 md:flex md:space-x-2 items-center">
                         <button onclick="switchTab('dashboard')" id="nav-dashboard" class="text-sm font-bold bg-white dark:bg-slate-800 text-xfinity dark:text-xfinity-light px-4 py-2 rounded-full shadow-sm border border-slate-200 dark:border-slate-700 transition-all">Tools</button>
                         <button onclick="switchTab('directory')" id="nav-directory" class="text-sm font-medium text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white px-4 py-2 rounded-full hover:bg-slate-100/50 dark:hover:bg-slate-800/50 transition-all">Directory</button>
-                        <button onclick="switchTab('holidays')" id="nav-holidays" class="text-sm font-medium text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white px-4 py-2 rounded-full hover:bg-slate-100/50 dark:hover:bg-slate-800/50 transition-all">Holiday Hours</button>
                         <button onclick="switchTab('joke')" id="nav-joke" class="text-sm font-medium text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white px-4 py-2 rounded-full hover:bg-slate-100/50 dark:hover:bg-slate-800/50 transition-all">Joke of the Day</button>
                     </div>
                 </div>
@@ -132,7 +131,6 @@
             <div class="px-4 pt-2 pb-6 space-y-2 flex flex-col">
                 <button onclick="switchTab('dashboard')" class="block px-4 py-3 rounded-xl text-lg font-bold text-slate-900 dark:text-white hover:bg-white/60 dark:hover:bg-slate-800 text-left transition-colors">Tools Dashboard</button>
                 <button onclick="switchTab('directory')" class="block px-4 py-3 rounded-xl text-lg font-bold text-slate-900 dark:text-white hover:bg-white/60 dark:hover:bg-slate-800 text-left transition-colors">Directory</button>
-                <button onclick="switchTab('holidays')" class="block px-4 py-3 rounded-xl text-lg font-bold text-slate-900 dark:text-white hover:bg-white/60 dark:hover:bg-slate-800 text-left transition-colors">Holiday Hours</button>
                 <button onclick="switchTab('joke')" class="block px-4 py-3 rounded-xl text-lg font-bold text-slate-900 dark:text-white hover:bg-white/60 dark:hover:bg-slate-800 text-left transition-colors">Joke of the Day</button>
             </div>
         </div>
@@ -198,73 +196,6 @@
                     </table>
                 </div>
                 <div id="no-results" class="hidden px-6 py-16 text-center text-slate-500 dark:text-slate-400 font-medium">No results found matching your search.</div>
-            </div>
-        </div>
-
-        <div id="view-holidays" class="hidden fade-in">
-            <div class="mb-12">
-                <h1 class="text-4xl md:text-6xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-slate-900 via-purple-900 to-xfinity dark:from-white dark:via-purple-200 dark:to-xfinity-light tracking-tight mb-4 drop-shadow-sm">Holiday Hours</h1>
-                <p class="text-lg font-medium text-slate-600 dark:text-slate-400">Store hours and closures for observed holidays (2026-2027).</p>
-            </div>
-            <div class="glass rounded-3xl shadow-xl overflow-hidden border border-white/50 dark:border-slate-700/50">
-                <div class="min-w-full overflow-x-auto">
-                    <table class="min-w-full divide-y divide-slate-200 dark:divide-slate-700/50">
-                        <thead class="bg-slate-100/50 dark:bg-slate-800/50">
-                            <tr>
-                                <th class="px-6 py-5 text-left text-xs font-bold text-slate-500 dark:text-slate-400 uppercase tracking-widest">Date</th>
-                                <th class="px-6 py-5 text-left text-xs font-bold text-slate-500 dark:text-slate-400 uppercase tracking-widest">Holiday</th>
-                                <th class="px-6 py-5 text-left text-xs font-bold text-slate-500 dark:text-slate-400 uppercase tracking-widest">Hours / Status</th>
-                            </tr>
-                        </thead>
-                        <tbody class="divide-y divide-slate-100/50 dark:divide-slate-700/50 bg-white/30 dark:bg-slate-900/30">
-                            <tr class="hover:bg-white/50 dark:hover:bg-slate-800/50 transition-colors duration-200">
-                                <td class="px-6 py-4 text-sm font-semibold text-slate-800 dark:text-slate-200">Monday, Jan 19, 2026</td>
-                                <td class="px-6 py-4 text-sm text-slate-600 dark:text-slate-400">MLK Day</td>
-                                <td class="px-6 py-4"><span class="px-3 py-1 text-xs font-bold rounded-full bg-slate-200/80 dark:bg-slate-700 text-slate-800 dark:text-white">BAU</span></td>
-                            </tr>
-                            <tr class="hover:bg-white/50 dark:hover:bg-slate-800/50 transition-colors duration-200">
-                                <td class="px-6 py-4 text-sm font-semibold text-slate-800 dark:text-slate-200">Sunday, April 5, 2026</td>
-                                <td class="px-6 py-4 text-sm text-slate-600 dark:text-slate-400">Easter</td>
-                                <td class="px-6 py-4"><span class="px-3 py-1 text-xs font-bold rounded-full bg-red-100 dark:bg-red-900/40 text-red-600 dark:text-red-400 shadow-sm">Closed</span></td>
-                            </tr>
-                            <tr class="hover:bg-white/50 dark:hover:bg-slate-800/50 transition-colors duration-200">
-                                <td class="px-6 py-4 text-sm font-semibold text-slate-800 dark:text-slate-200">Monday, May 25, 2026</td>
-                                <td class="px-6 py-4 text-sm text-slate-600 dark:text-slate-400">Memorial Day</td>
-                                <td class="px-6 py-4"><span class="px-3 py-1 text-xs font-bold rounded-full bg-slate-200/80 dark:bg-slate-700 text-slate-800 dark:text-white">Close at 6</span></td>
-                            </tr>
-                            <tr class="hover:bg-white/50 dark:hover:bg-slate-800/50 transition-colors duration-200">
-                                <td class="px-6 py-4 text-sm font-semibold text-slate-800 dark:text-slate-200">Friday, June 19, 2026</td>
-                                <td class="px-6 py-4 text-sm text-slate-600 dark:text-slate-400">Juneteenth</td>
-                                <td class="px-6 py-4"><span class="px-3 py-1 text-xs font-bold rounded-full bg-slate-200/80 dark:bg-slate-700 text-slate-800 dark:text-white">BAU</span></td>
-                            </tr>
-                            <tr class="hover:bg-white/50 dark:hover:bg-slate-800/50 transition-colors duration-200">
-                                <td class="px-6 py-4 text-sm font-semibold text-slate-800 dark:text-slate-200">Saturday, July 4, 2026</td>
-                                <td class="px-6 py-4 text-sm text-slate-600 dark:text-slate-400">Independence Day</td>
-                                <td class="px-6 py-4"><span class="px-3 py-1 text-xs font-bold rounded-full bg-slate-200/80 dark:bg-slate-700 text-slate-800 dark:text-white">Close at 6</span></td>
-                            </tr>
-                            <tr class="hover:bg-white/50 dark:hover:bg-slate-800/50 transition-colors duration-200">
-                                <td class="px-6 py-4 text-sm font-semibold text-slate-800 dark:text-slate-200">Monday, Sept 7, 2026</td>
-                                <td class="px-6 py-4 text-sm text-slate-600 dark:text-slate-400">Labor Day</td>
-                                <td class="px-6 py-4"><span class="px-3 py-1 text-xs font-bold rounded-full bg-slate-200/80 dark:bg-slate-700 text-slate-800 dark:text-white">BAU</span></td>
-                            </tr>
-                            <tr class="hover:bg-white/50 dark:hover:bg-slate-800/50 transition-colors duration-200">
-                                <td class="px-6 py-4 text-sm font-semibold text-slate-800 dark:text-slate-200">Thursday, Nov 26, 2026</td>
-                                <td class="px-6 py-4 text-sm text-slate-600 dark:text-slate-400">Thanksgiving</td>
-                                <td class="px-6 py-4"><span class="px-3 py-1 text-xs font-bold rounded-full bg-red-100 dark:bg-red-900/40 text-red-600 dark:text-red-400 shadow-sm">Closed</span></td>
-                            </tr>
-                            <tr class="hover:bg-white/50 dark:hover:bg-slate-800/50 transition-colors duration-200">
-                                <td class="px-6 py-4 text-sm font-semibold text-slate-800 dark:text-slate-200">Friday, Dec 25, 2026</td>
-                                <td class="px-6 py-4 text-sm text-slate-600 dark:text-slate-400">Christmas</td>
-                                <td class="px-6 py-4"><span class="px-3 py-1 text-xs font-bold rounded-full bg-red-100 dark:bg-red-900/40 text-red-600 dark:text-red-400 shadow-sm">Closed</span></td>
-                            </tr>
-                            <tr class="hover:bg-white/50 dark:hover:bg-slate-800/50 transition-colors duration-200">
-                                <td class="px-6 py-4 text-sm font-semibold text-slate-800 dark:text-slate-200">Friday, Jan 1, 2027</td>
-                                <td class="px-6 py-4 text-sm text-slate-600 dark:text-slate-400">New Years Day</td>
-                                <td class="px-6 py-4"><span class="px-3 py-1 text-xs font-bold rounded-full bg-slate-200/80 dark:bg-slate-700 text-slate-800 dark:text-white">11 - 7</span></td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
             </div>
         </div>
 
@@ -551,7 +482,7 @@
         }
 
         function switchTab(tabId) {
-            ['dashboard', 'directory', 'holidays', 'joke'].forEach(id => {
+            ['dashboard', 'directory', 'joke'].forEach(id => {
                 const el = document.getElementById(`view-${id}`);
                 const btn = document.getElementById(`nav-${id}`);
                 
